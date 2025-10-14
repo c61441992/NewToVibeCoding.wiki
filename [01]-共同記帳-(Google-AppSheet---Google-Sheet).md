@@ -67,4 +67,15 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 年月 Type 設定為 Text, Formula = TEXT([日期],'yyyy-mm'), 讓它自動根據日期去產生。
 
+-> 這邊設定好之後就可以到右邊的 APP 介面操作看看 insert 資料了!! 記帳的初步功能也算完成了 XDDD
+<img width="369" height="645" alt="image" src="https://github.com/user-attachments/assets/383a2e88-3b0c-4266-90e1-e267a3ec5038" />
 
+## Step 3. Security 設定
+
+既然是共同記帳, 當然不能只有自己有權限去記帳, 也要加入共同記帳者的資料, 這就要來到 Security 設定頁面了。
+
+到左側欄第五的 icon Security 設定頁面: Security->Require sign-in->Manage users, 加入需要共同記帳的 gmail 帳戶並分享給對方使用吧!
+
+## Step 4. 下載 APP
+
+到 APP store 安裝 AppSheet。
