@@ -19,7 +19,7 @@ Q_Q 都還沒開始就已經結束了, 只好再問 GPT 老大有沒有其他的
 
 ## Step 1. 建立資料庫
 AppSheet 支援多種資料庫來源, 而我使用的是 Google Sheet, 所以一開始要到 [Google Sheet](https://docs.google.com/spreadsheets/u/0/) 建立你的資料表
-<img width="1015" height="911" alt="image" src="https://github.com/user-attachments/assets/954a8268-aedd-4238-9e4e-c44d58a4ab25" />
+<img alt="image" src="https://github.com/user-attachments/assets/954a8268-aedd-4238-9e4e-c44d58a4ab25" />
 
 由上圖可以見到我建立了三個分頁, 分別是家庭支出、每月結算和FilterTable，接下來會一一講解用途，首先先建立出你的試算表文件, 然後建立這三個分頁, 家庭支出的欄位設計如我圖片所展示的:
 - 日期：記錄支出日期
@@ -68,7 +68,7 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 年月 Type 設定為 Text, Formula = TEXT([日期],'yyyy-mm'), 讓它自動根據日期去產生。
 
 -> 這邊設定好之後就可以到右邊的 APP 介面操作看看 insert 資料了!! 記帳的初步功能也算完成了 XDDD
-<img width="369" height="645" alt="image" src="https://github.com/user-attachments/assets/383a2e88-3b0c-4266-90e1-e267a3ec5038" />
+<img alt="image" src="https://github.com/user-attachments/assets/383a2e88-3b0c-4266-90e1-e267a3ec5038" />
 
 ## Step 3. Security 設定
 
