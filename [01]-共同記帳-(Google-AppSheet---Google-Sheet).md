@@ -79,3 +79,7 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 ## Step 4. 下載 APP
 
 到 APP store 安裝 AppSheet。
+
+# 進階功能開發與設定
+
+待續...
