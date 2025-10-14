@@ -51,7 +51,7 @@ FilterTable 的欄位設計:
 填寫完你的App name 後, Select data source 選擇 "Google Sheets" 點選你剛剛建立的試算表，Default 就會建立出家庭支出的頁面。
 
 首先先到左側欄第二的 icon 點下去來到 "Data" 設定
-<img width="1156" height="797" alt="image" src="https://github.com/user-attachments/assets/645cfbaa-4bae-4d3c-9134-608dad8189c5" />
+<img alt="image" src="https://github.com/user-attachments/assets/645cfbaa-4bae-4d3c-9134-608dad8189c5" />
 
 日期 Type 設定為 Date, 然後因為我不想要每次記帳都還要在那邊填日期, 所以在 Formula 的欄位中我直接填入 "= TODAY()" 讓他在新增資料的時候自動帶入當下的日期。
 
