@@ -82,4 +82,38 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 # 進階功能開發與設定
 
+## 每月結算功能
+
+有了前面"家庭支出"頁面後就可以新增幾筆測試資料, 或是直接修改試算表檔案加入幾筆測資再開始進行"每月結算"功能的開發。
+
+這個功能可以用 AppSheet 來撈資料後計算, 但是 GPT 不建議這麼做，原因如下:
+<img alt="image" src="https://github.com/user-attachments/assets/d09a0b7c-e988-47cc-b4a1-0050fbfc7ce8" />
+
+所以這邊我們要先回到google sheet對"每月結算"分頁做設定：
+- 在欄位年月的地方加入公式: `=UNIQUE(FILTER('家庭支出'!I:I, '家庭支出'!I:I<>""))`
+- XXX支出: `=SUMIFS('家庭支出'!C:C,'家庭支出'!F:F, "XXX", '家庭支出'!D:D,"支出", '家庭支出'!I:I, A2)`
+- OOO支出: `=SUMIFS('家庭支出'!C:C,'家庭支出'!F:F, "OOO", '家庭支出'!D:D,"支出",'家庭支出'!I:I, A2)`
+- 共同帳戶支出 = `SUMIFS('家庭支出'!C:C,'家庭支出'!F:F, "共同帳戶", '家庭支出'!D:D,"支出",'家庭支出'!I:I, A2)`
+- 總支出: `=SUMIFS('家庭支出'!C:C,'家庭支出'!D:D,"支出",'家庭支出'!I:I,A2)`
+這樣所有計算都會在 google sheet 中完成, AppSheet 只要秀資料就可以了。
+
+現在回到 AppSheet, Data->Add new data, 選擇 google sheet 每月結算分頁, 如下圖, 在新增的時候會見到"Update, Add, Delete", 由於這邊資料我不希望使用者誤動到它, 所以我這邊有把它修改成 Read-Only (這邊點太快不小心沒有改設定也沒關係, 事後可以再修改)
+<img alt="image" src="https://github.com/user-attachments/assets/8499ebb3-e3a7-4357-9cd6-c5309aba5f99" />
+
+然後Data->每月結算修正資料表的Type設定如下:
+<img alt="image" src="https://github.com/user-attachments/assets/240ac95d-beac-4634-9bd4-50f8e6013596" />
+
+接著到左側第三個 icon -> Views -> 點 Primary Navigation 旁邊的 + 號 (Add View) -> Create a new view
+<img alt="image" src="https://github.com/user-attachments/assets/b561d3a8-d851-43ac-b16a-0493fa45a506" />
+- For this data 選擇剛剛新增入的"每月結算"
+- View Type 選擇 Table
+
+新增這個View的時候會發現這個 New View 變成第一個, "家庭支出"變成第二的, 如果不滿意這個順序可以在 Position 中調整。
+
+這樣就完成了每月結算的功能了~
+
+(其實每個步驟設定都還有一些小細節需要調整, 但目前我們先完成功能面再來慢慢喬細節, 畢竟不是每個人都在乎一些細節的部份)
+
+## 消費分析
+
 待續...
