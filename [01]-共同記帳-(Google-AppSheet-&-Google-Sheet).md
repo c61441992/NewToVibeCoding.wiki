@@ -139,3 +139,35 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 > 所以需要一個「中介資料表」來當成「全域變數」，讓 View 選擇的年月 → 自動影響 Slice。
 
 (不知道這對於不會寫 code 的人來說是不是很好理解, 一開始我卡了一陣子就是搞不懂我要怎麼搞一個 dropdown list 連動, 後面才發現要這樣做...)
+
+首先, 到 Data->Add New Data 將 FilterTable 加進來, 如下將年月選擇設為 Enum:
+
+<img alt="image" src="https://github.com/user-attachments/assets/f5209e02-deae-455b-a40a-7b13aeb3232e" />
+
+點選年月選擇旁邊的鉛筆進入編輯細節的畫面, 找到 Data Validity:
+
+<img alt="image" src="https://github.com/user-attachments/assets/34305fbd-eedf-488c-a93c-3ec822152825" />
+
+Valid If 設定如下:
+```
+SORT(
+  UNIQUE(
+    SELECT(
+      家庭支出[年月],
+      ISNOTBLANK([年月])
+    )
+  ),
+  TRUE
+)
+```
+
+這個是去撈家庭支出現有的年月資料並它轉成 Enum value, 以此來達到不用手動去填寫要查看的年月。
+
+Data 建置完之後到 View 的地方 Reference Views -> Add View, 設定如下:
+
+<img alt="image" src="https://github.com/user-attachments/assets/054f8ece-9382-487a-9c3a-340a21b3e89d" />
+
+
+
+
+### 消費分析 -- Result(圓餅圖)
