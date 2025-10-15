@@ -127,4 +127,15 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 <img alt="image" src="https://github.com/user-attachments/assets/1c054367-7f47-4420-919c-c7299f9ba756" />
 
-待續...
+這是由兩個 View 所組成的, 一個是"選擇月份", 一個是"Result"。
+
+### 消費分析 -- 選擇月份
+
+月份的選擇有幾個做法, 但我覺得直接有選單讓使用者點選要哪個月份是最直覺也是最常見的, 所以這邊就只寫出用選單給使用者點選的作法。
+
+> [!IMPORTANT] 
+> AppSheet 的 View（例如 dropdown list）本身不能直接「傳值」給 Slice。
+>
+> 所以需要一個「中介資料表」來當成「全域變數」，讓 View 選擇的年月 → 自動影響 Slice。
+
+(不知道這對於不會寫 code 的人來說是不是很好理解, 一開始我卡了一陣子就是搞不懂我要怎麼搞一個 dropdown list 連動, 後面才發現要這樣做...)
