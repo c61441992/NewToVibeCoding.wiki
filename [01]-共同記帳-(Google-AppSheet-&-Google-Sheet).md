@@ -97,7 +97,10 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 - 總支出: `=SUMIFS('家庭支出'!C:C,'家庭支出'!D:D,"支出",'家庭支出'!I:I,A2)`
 這樣所有計算都會在 google sheet 中完成, AppSheet 只要秀資料就可以了。
 
-現在回到 AppSheet, Data->Add new data, 選擇 google sheet 每月結算分頁, 如下圖, 在新增的時候會見到"Update, Add, Delete", 由於這邊資料我不希望使用者誤動到它, 所以我這邊有把它修改成 Read-Only (這邊點太快不小心沒有改設定也沒關係, 事後可以再修改)
+現在回到 AppSheet, Data->Add new data, 選擇 google sheet 每月結算分頁, 如下圖, 在新增的時候會見到"Update, Add, Delete", 由於這邊資料我不希望使用者誤動到它, 所以我這邊有把它修改成 Read-Only 
+
+(這邊點太快不小心沒有改設定也沒關係, 事後可以再修改)
+
 <img alt="image" src="https://github.com/user-attachments/assets/8499ebb3-e3a7-4357-9cd6-c5309aba5f99" />
 
 然後Data->每月結算修正資料表的Type設定如下:
