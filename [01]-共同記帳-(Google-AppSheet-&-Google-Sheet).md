@@ -169,6 +169,35 @@ Data 建置完之後到 View 的地方 Reference Views -> Add View, 設定如下
 
 這個建置完之後就可以透過這個 View 來選擇你要看的圓餅圖介面, 你選的年月會去更新 google sheet FilterTable 分頁的年月選擇, 接下來就是建立一個 Slice 去抓 FilterTable的值然後篩選出該年月的資料, 讓我們進入到下一個環節繼續。
 
-
 ### 消費分析 -- Result(圓餅圖)
 
+我的圓餅圖希望可以秀出我選擇的那個月份的消費類別占比, 為了能夠 filter 出特定月份資料, 我們需要到 Data 建立一個 Slice 如下:
+
+<img alt="image" src="https://github.com/user-attachments/assets/8b2b0a95-a8f8-46d7-816b-9b87762c5587" />
+
+可以見到我建立了一個"支出_依月份過濾"的 Slice, Source Table 是家庭支出, 然後在 Row filter condition 做了以下設定:
+```
+AND(
+  [收入/支出] = "支出",
+  [年月] = ANY(FilterTable[年月選擇])
+)
+```
+只撈出支出的 data 並且年月需要等於 FilterTable 的年月選擇。
+
+接下來再到 View 建立一個 reference view 叫 Result 並且設定如下:
+
+<img alt="image" src="https://github.com/user-attachments/assets/1517cf23-b7ca-4648-a6e0-cb8f53ad516f" />
+
+
+### 消費分析 -- 介面整合
+
+現在要將前面做好的兩個 reference view 結合成一個頁面, 再次來到 View-> Primary Navigation 新增一個 view "消費分析"。
+
+View Type 選擇 dashboard, 然後在 View Options-> View entries 這地方加入剛剛建立的兩個 reference view 並開啟 Interactive mode。
+
+<img alt="image" src="https://github.com/user-attachments/assets/51f32ecb-6bdb-498e-ab75-30fe7cb2301a" />
+
+這樣就打完收工了。
+
+(後面有點懶得一個一個打了所以就直接截圖, 等有空的時候會再慢慢把這份文件寫完整, 下面應該會先寫一些細節怎麼喬再回頭把文章順一下)
+(待續...)
