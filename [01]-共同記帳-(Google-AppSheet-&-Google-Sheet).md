@@ -167,7 +167,8 @@ Data 建置完之後到 View 的地方 Reference Views -> Add View, 設定如下
 
 <img alt="image" src="https://github.com/user-attachments/assets/054f8ece-9382-487a-9c3a-340a21b3e89d" />
 
-
+這個建置完之後就可以透過這個 View 來選擇你要看的圓餅圖介面, 你選的年月會去更新 google sheet FilterTable 分頁的年月選擇, 接下來就是建立一個 Slice 去抓 FilterTable的值然後篩選出該年月的資料, 讓我們進入到下一個環節繼續。
 
 
 ### 消費分析 -- Result(圓餅圖)
+
