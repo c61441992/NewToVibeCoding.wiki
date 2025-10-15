@@ -123,7 +123,8 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 ## 消費分析
 
-這個功能就有點麻煩了, 希望呈現效果如下圖:
+這個功能就有點麻煩了, 首先, 我們希望呈現的最後結果如下圖:
 
 <img alt="image" src="https://github.com/user-attachments/assets/1c054367-7f47-4420-919c-c7299f9ba756" />
 
+待續...
