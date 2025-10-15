@@ -8,7 +8,7 @@
 
 想好了需求之後, 我就開始問 ChatGPT 我要如何開始進行 Vibe Coding, GPT 首推的是 'Glide' 這個工具, 但當我跟他聊沒幾句話就發生了...
 
-_`登登, 您的免費次數用完了`_
+> _`登登, 您的免費次數用完了`_
 
 Q_Q 都還沒開始就已經結束了, 只好再問 GPT 老大有沒有其他的工具可以使用, 它給了我幾個選擇: Adalo, Softr, Bubble, Thunkable, AppSheet。
 
@@ -67,7 +67,9 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 年月 Type 設定為 Text, Formula = TEXT([日期],'yyyy-mm'), 讓它自動根據日期去產生。
 
--> 這邊設定好之後就可以到右邊的 APP 介面操作看看 insert 資料了!! 記帳的初步功能也算完成了 XDDD
+> [!NOTE]  
+> 這邊設定好之後就可以到右邊的 APP 介面操作看看 insert 資料了!! 記帳的初步功能也算完成了 XDDD
+
 <img alt="image" src="https://github.com/user-attachments/assets/383a2e88-3b0c-4266-90e1-e267a3ec5038" />
 
 ## Step 3. Security 設定
@@ -99,7 +101,8 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 現在回到 AppSheet, Data->Add new data, 選擇 google sheet 每月結算分頁, 如下圖, 在新增的時候會見到"Update, Add, Delete", 由於這邊資料我不希望使用者誤動到它, 所以我這邊有把它修改成 Read-Only 
 
-(這邊點太快不小心沒有改設定也沒關係, 事後可以再修改)
+> [!NOTE] 
+> 這邊點太快不小心沒有改設定也沒關係, 事後可以再修改
 
 <img alt="image" src="https://github.com/user-attachments/assets/8499ebb3-e3a7-4357-9cd6-c5309aba5f99" />
 
@@ -115,7 +118,8 @@ PayBy Type 設定為 Enum, 然後點選欄位左邊的鉛筆到 Type Details-> V
 
 這樣就完成了每月結算的功能了~
 
-(:point_right: 其實每個步驟設定都還有一些小細節需要調整, 但目前我們先完成功能面再來慢慢喬細節, 畢竟不是每個人都在乎一些細節的部份)
+> [!NOTE] 
+> 其實每個步驟設定都還有一些小細節需要調整, 但目前我們先完成功能面再來慢慢喬細節, 畢竟不是每個人都在乎一些細節的部份)
 
 ## 消費分析
 
